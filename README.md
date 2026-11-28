@@ -24,5 +24,5 @@ Desenvolvo aplicações web para organizar processos e facilitar tarefas do dia 
 
 ## Meus contatos
 
--Email: marcel.k.m.rodrigues@gmail.com
--Instagram: martinyxzz
+- Email: marcel.k.m.rodrigues@gmail.com
+- Instagram: martinyxzz
