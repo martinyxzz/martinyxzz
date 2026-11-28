@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou Marcel Martiny👋
 
-<!--
-**martinyxzz/martinyxzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvo aplicações web para organizar processos e facilitar tarefas do dia a dia. Tenho trabalhado com interfaces responsivas, aplicações instaláveis como PWA e integração com bancos de dados.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Controle de Malotes** — aplicação web para registrar o recebimento de malotes, validar o ID da ótica, capturar fotos e consultar o histórico.
+- **Finanças — Visão Geral** — projeto web para acompanhar informações financeiras em uma interface organizada.
+
+## Tecnologias e ferramentas
+
+- PHP
+- HTML, CSS e JavaScript
+- Aplicações web e PWA
+- Microsoft Access
+- Firebird
+- Supabase
+
+## No que tenho interesse
+
+- Criar aplicações simples e úteis para processos reais.
+- Melhorar a organização, a responsividade e a experiência de uso de projetos web.
+- Integrar interfaces com bancos de dados e automatizar tarefas.
+
+## Meus contatos
+
+-Email: marcel.k.m.rodrigues@gmail.com
+-Instagram: martinyxzz
